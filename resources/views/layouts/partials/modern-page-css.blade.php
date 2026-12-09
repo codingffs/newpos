@@ -1,0 +1,1 @@
+{{-- Global design system is loaded via layouts.partials.global-theme-css in layouts.app --}}
